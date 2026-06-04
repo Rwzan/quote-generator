@@ -2,6 +2,8 @@
 
 A simple web app that generates random inspirational quotes with a click.
 
+Live link: https://rwzan.github.io/quote-generator/
+
 ## 🚀 Features
 - Generates random quotes
 - Simple and clean UI
